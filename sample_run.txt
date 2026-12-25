@@ -1,0 +1,99 @@
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Search a book by ID
+4. Issue a book
+5. Return a book
+6. Exit
+================================================
+Enter your choice: Enter book ID: Enter book title: Enter author name: Enter number of copies: Book added successfully.
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Search a book by ID
+4. Issue a book
+5. Return a book
+6. Exit
+================================================
+Enter your choice: Enter book ID: Enter book title: Enter author name: Enter number of copies: Book added successfully.
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Search a book by ID
+4. Issue a book
+5. Return a book
+6. Exit
+================================================
+Enter your choice: 
+Book ID  Title                      Author                  Total  Available
+------------------------------------------------------------------------
+101      C Programming              E. Balagurusamy             3          3
+102      Data Structures            Seymour Lipschutz           2          2
+------------------------------------------------------------------------
+Total book titles: 2
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Search a book by ID
+4. Issue a book
+5. Return a book
+6. Exit
+================================================
+Enter your choice: Enter book ID to search: 
+--------- BOOK DETAILS ---------
+Book ID          : 101
+Title            : C Programming
+Author           : E. Balagurusamy
+Total copies     : 3
+Available copies : 3
+--------------------------------
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Search a book by ID
+4. Issue a book
+5. Return a book
+6. Exit
+================================================
+Enter your choice: Enter book ID to issue: Book issued successfully. Available copies: 2
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Search a book by ID
+4. Issue a book
+5. Return a book
+6. Exit
+================================================
+Enter your choice: Enter book ID to return: Book returned successfully. Available copies: 3
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Search a book by ID
+4. Issue a book
+5. Return a book
+6. Exit
+================================================
+Enter your choice: 
+Book ID  Title                      Author                  Total  Available
+------------------------------------------------------------------------
+101      C Programming              E. Balagurusamy             3          3
+102      Data Structures            Seymour Lipschutz           2          2
+------------------------------------------------------------------------
+Total book titles: 2
+
+========== LIBRARY MANAGEMENT SYSTEM ==========
+1. Add a book
+2. Display all books
+3. Search a book by ID
+4. Issue a book
+5. Return a book
+6. Exit
+================================================
+Enter your choice: Thank you for using the Library Management System.
