@@ -42,7 +42,7 @@ This version stores book records in an array in memory. All book records are cle
 - Book ID: `102`, Title: `Data Structures`, Author: `Seymour Lipschutz`, Copies: `2`
 
 ## Team members
-1. SHAILESH VERASIGAMANI
+1. SHAILESH VEERASIGAMANI
 2. SELVA KARTHIK P
 3. KOUSIK KANAGAVEL ABIRAMI
 
