@@ -46,16 +46,4 @@ This version stores book records in an array in memory. All book records are cle
 2. SELVA KARTHIK P
 3. KOUSIK KANAGAVEL ABIRAMI
 
-## Repository contents
-- `library_management.c` – complete C source code.
-- `README.md` – project overview and compile/run instructions.
-- `project_report.pdf` – mini-project report.
-- `Library_Management_Mini_Project_Report.docx` – editable report copy.
-- `sample_run.txt` – sample console session.
-- `screenshots/` – sample console output images.
 
-## Before final submission
-- Fill in each student's register number, department, team number and faculty name in the report.
-- Run the program on the submission computer and replace sample screenshots with genuine screenshots from that run.
-- Execute each test case and mark its result accurately in the report.
-- Confirm the repository is **Public** and test that its URL opens without signing in.
